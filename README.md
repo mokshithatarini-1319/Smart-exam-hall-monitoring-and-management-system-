@@ -19,6 +19,11 @@ It helps invigilators manage examination schedules, monitor the remaining examin
 - Implement Pause and Resume functionality.
 - Automatically record examination start and end times using the RTC.
 
+## Block Diagram
+
+![Smart Exam Hall Monitoring System](Images/Block_Diagram.png)
+
+
 ## Key Features
 
 - **Real-Time Clock:** Displays the current date and time.
@@ -104,7 +109,3 @@ The project provides an automated and user-friendly solution for examination hal
 ## Author
 
 Developed as an academic embedded systems project.
-
-## Block Diagram
-
-![Smart Exam Hall Monitoring System](Images/Block_Diagram.png)
